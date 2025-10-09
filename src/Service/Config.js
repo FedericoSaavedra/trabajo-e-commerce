@@ -2,12 +2,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBgkWlD8uO1UneoC625ffKOTMk0mvto9Bo",
-  authDomain: "final-saavedra-federico.firebaseapp.com",
-  projectId: "final-saavedra-federico",
-  storageBucket: "final-saavedra-federico.firebasestorage.app",
-  messagingSenderId: "367943578273",
-  appId: "1:367943578273:web:2c1ca3893faf76493976e0"
+  apiKey:import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain:import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId:import.meta.env.VITE_FIREBASE_PROJECT_ID ,
+  storageBucket:import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ,
+  messagingSenderId:import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ,
+  appId:import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 
