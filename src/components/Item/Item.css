@@ -1,0 +1,51 @@
+.cardProducto{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    background-color:oklab(57.74399999999999% -0.0491 -0.1823 / 0.949);
+    border: 1px solid #dedbdb;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(55, 197, 102, 0.97);
+    transition: all 0.3s ease-in-out;
+}
+.cardProducto:hover{
+    transform: scale(0.98);
+}
+.cardProducto img{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+.cardProducto h3{
+   margin-bottom: 5px;
+   font-size: 1.6em;
+   color:aliceblue;
+   font-family:Georgia, 'Times New Roman', Times, serif;
+   font-weight: bold;
+}
+.cardProducto p{
+    font-size: 1.5em;
+    font-family: "Arial, Helvetica, sans-serif";
+    color: aliceblue;
+    margin-bottom: 10px;
+    padding: 10px;;
+}
+.cardProducto button{
+    background-color:yellow;
+    color: rgba(3, 3, 3, 0.893);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.0em;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+.cardProducto button:hover{
+    background-color: rgb(240, 240, 60);
+}
