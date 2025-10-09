@@ -1,6 +1,6 @@
 import "./NavBar.css"
 import CartWidget from "../CartWidget/CartWidget"
-import { Link} from "react-router-dom"
+import { Link } from "react-router-dom"
 
 const NavBar = () => {
 
@@ -12,7 +12,7 @@ const NavBar = () => {
         <nav>
           <ul>
             <li>
-              <Link to="/categoria/vestimenta">Vestimentas</Link>
+              <Link to="/categoria/indumentaria">Indumentaria</Link>
             </li>
             <li>
               <Link to="/categoria/calzados">Calzados</Link>
